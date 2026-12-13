@@ -1,0 +1,30 @@
+/* main window */
+QWidget#dice_window {
+    background-color: #ffffff;
+    font-family: "Segoe UI";
+    font-size: 14px;
+}
+
+/* buttons */
+QPushButton {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* throw button - blue */
+QPushButton#throw_button {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: 1px solid #1d4ed8;
+}
+QPushButton#throw_button:hover   { background-color: #3b82f6; }
+QPushButton#throw_button:pressed { background-color: #1e40af; }
+
+/* start over button - light gray */
+QPushButton#reset_button {
+    background-color: #f1f5f9;
+    color: #1e293b;
+    border: 1px solid #cbd5e1;
+}
+QPushButton#reset_button:hover   { background-color: #e2e8f0; }
+QPushButton#reset_button:pressed { background-color: #cbd5e1; }
